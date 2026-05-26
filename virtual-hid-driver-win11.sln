@@ -1,6 +1,10 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
+# VS2022 original:
 # Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# VisualStudioVersion = 17.0.31903.59
+# VS2019 active:
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31911.196
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VirtualHidDriverWin11", "driver\VirtualHidDriverWin11.vcxproj", "{B6EB55CE-441E-4491-90FA-67F08A4004D8}"
 EndProject
