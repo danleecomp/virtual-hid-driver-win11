@@ -23,8 +23,11 @@
     <!-- VS2022 original:
     <PlatformToolset>v143</PlatformToolset>
     -->
-    <!-- VS2019 active -->
+    <!-- VS2019 previous:
     <PlatformToolset>v142</PlatformToolset>
+    -->
+    <!-- VS2026 active -->
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
@@ -33,8 +36,11 @@
     <!-- VS2022 original:
     <PlatformToolset>v143</PlatformToolset>
     -->
-    <!-- VS2019 active -->
+    <!-- VS2019 previous:
     <PlatformToolset>v142</PlatformToolset>
+    -->
+    <!-- VS2026 active -->
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>

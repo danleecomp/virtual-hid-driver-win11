@@ -10,10 +10,16 @@ PnpLockdown=1
 [DestinationDirs]
 DefaultDestDir=13
 
-[Manufacturer]
-%ManufacturerName%=Standard,NTamd64
+[SourceDisksNames]
+1=%DiskName%,,,
 
-[Standard.NTamd64]
+[SourceDisksFiles]
+VirtualHidDriverWin11.sys=1
+
+[Manufacturer]
+%ManufacturerName%=Standard,NTamd64.10.0...16299
+
+[Standard.NTamd64.10.0...16299]
 %DeviceName%=VirtualHidDriverWin11_Install, Root\VirtualHidDriverWin11
 
 [VirtualHidDriverWin11_Install.NT]
@@ -47,5 +53,6 @@ KmdfLibraryVersion=1.15
 [Strings]
 ProviderName="virtual-hid-driver-win11"
 ManufacturerName="virtual-hid-driver-win11"
+DiskName="virtual-hid-driver-win11 installation media"
 DeviceName="virtual-hid-driver-win11 Virtual HID Source"
 ServiceName="virtual-hid-driver-win11"
