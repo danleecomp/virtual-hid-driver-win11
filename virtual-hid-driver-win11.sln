@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VirtualHidDriverWin11", "driver\VirtualHidDriverWin11.vcxproj", "{B6EB55CE-441E-4491-90FA-67F08A4004D8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "vhidclient", "user\vhidclient.vcxproj", "{18B7530B-4CCC-4EB3-A428-ED7CE246191B}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|x64 = Debug|x64
+        Release|x64 = Release|x64
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {B6EB55CE-441E-4491-90FA-67F08A4004D8}.Debug|x64.ActiveCfg = Debug|x64
+        {B6EB55CE-441E-4491-90FA-67F08A4004D8}.Debug|x64.Build.0 = Debug|x64
+        {B6EB55CE-441E-4491-90FA-67F08A4004D8}.Release|x64.ActiveCfg = Release|x64
+        {B6EB55CE-441E-4491-90FA-67F08A4004D8}.Release|x64.Build.0 = Release|x64
+        {18B7530B-4CCC-4EB3-A428-ED7CE246191B}.Debug|x64.ActiveCfg = Debug|x64
+        {18B7530B-4CCC-4EB3-A428-ED7CE246191B}.Debug|x64.Build.0 = Debug|x64
+        {18B7530B-4CCC-4EB3-A428-ED7CE246191B}.Release|x64.ActiveCfg = Release|x64
+        {18B7530B-4CCC-4EB3-A428-ED7CE246191B}.Release|x64.Build.0 = Release|x64
+    EndGlobalSection
+    GlobalSection(SolutionProperties) = preSolution
+        HideSolutionNode = FALSE
+    EndGlobalSection
+    GlobalSection(ExtensibilityGlobals) = postSolution
+        SolutionGuid = {4FBBC3AD-34BF-4E16-8D2F-C8EC50C6CB60}
+    EndGlobalSection
+EndGlobal
